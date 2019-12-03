@@ -1,4 +1,3 @@
-List of languages that compile to JavaScript and many other transpilers
 
 ## Table of contents
 
